@@ -1,2 +1,5 @@
 hello world 
-hello humnan
+<<<<<<< HEAD
+hello human
+=======
+hello ai in feature-2
